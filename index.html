@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>𝕔𝕖𝕟𝕥𝕤𝕚𝕓𝕝𝕖</title>
+    <link rel="stylesheet" href="Style.CSS" />
+  </head>
+  
+  <body>
+    <div class="app-container">
+      <div class="input-container">
+        <div class="header">
+          <h1>𝕔𝕖𝕟𝕥𝕤𝕚𝕓𝕝𝕖</h1>
+        </div>
+
+        <div id="balance">Balance: $0.00</div>
+
+        <form id="transactionForm">
+          <label for="tx-date"> Transaction Date:</label>
+          <input type="date" id="tx-date" required>
+          <div id="date-display-div"></div>
+
+          <input
+            type="text"
+            id="description"
+            placeholder="Transaction Description"
+            required
+          />
+
+          <input
+            type="number"
+            id="amount"
+            placeholder="Amount"
+            step="0.01"
+            required
+          />
+
+          <select id="type" required>
+            <option value="income"> Income</option>
+            <option value="expense"> Expense</option>
+          </select>
+
+          <button type="submit">Add Transaction</button>
+        </form>
+      </div>
+          
+      
+
+      <div class="transactions-container">
+        <h2>Transactions</h2>
+        <div id="transactionList">
+          <!-- Dynamic transactions load here -->
+        </div>
+      </div>
+<div class ="right-column">
+      <div class="PDF-container">
+        <h3>Export Data</h3>
+        <p>Download an Excel copy of your transaction history!</p>
+
+        
+        <!-- Standardized execution callback trigger -->
+        <button onclick="DownloadReport()">Download Transaction History</button>
+      </div>
+    
+          <div class="graph-container">
+                    <h2>Financial Breakdown</h2>
+                            <div class="chart-wrapper">
+                              <canvas id="financeChart"></canvas>
+                            </div>
+          </div>
+    </div>
+  </div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>"
+    <script src="Main.Js"></script>
+  </body>
+</html>
